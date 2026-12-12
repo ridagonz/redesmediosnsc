@@ -13,6 +13,7 @@ interface Props {
   formats?: Format[];
   sort?: { value: string; options: { value: string; label: string }[] };
   allowAll?: boolean;
+  hidePlatform?: boolean;
 }
 
 export default function FilterBar(p: Props) {
@@ -46,11 +47,13 @@ export default function FilterBar(p: Props) {
           ))}
         </select>
       )}
-      <select value={p.platform ?? ""} onChange={(e) => set("red", e.target.value)} aria-label="Red">
-        <option value="">FB + IG</option>
-        <option value="facebook">Facebook</option>
-        <option value="instagram">Instagram</option>
-      </select>
+      {!p.hidePlatform && (
+        <select value={p.platform ?? ""} onChange={(e) => set("red", e.target.value)} aria-label="Red">
+          <option value="">FB + IG</option>
+          <option value="facebook">Facebook</option>
+          <option value="instagram">Instagram</option>
+        </select>
+      )}
       {p.formats && (
         <select value={p.format ?? ""} onChange={(e) => set("formato", e.target.value)} aria-label="Formato">
           <option value="">Todos los formatos</option>

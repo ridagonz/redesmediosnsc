@@ -1,5 +1,6 @@
 import Link from "next/link";
 import FilterBar from "@/components/FilterBar";
+import NetworkTabs from "@/components/NetworkTabs";
 import Kpi from "@/components/Kpi";
 import { TrendChart, Bars } from "@/components/Charts";
 import PostCard from "@/components/PostCard";
@@ -46,10 +47,11 @@ export default async function Overview({ searchParams }: { searchParams: Promise
       <div className="head">
         <div>
           <h1>Resumen de red</h1>
-          <p>{f.month === "all" ? "Todo el periodo cargado" : monthLabel(f.month, true)} · {data.profiles.length} perfiles · métricas acumuladas al corte del CSV</p>
+          <p>{f.month === "all" ? "Todo el periodo cargado" : monthLabel(f.month, true)} · {f.platform ? data.accounts.filter((a) => a.platform === f.platform).length : data.profiles.length} perfiles · métricas acumuladas al corte del CSV</p>
         </div>
-        <FilterBar months={months} month={f.month} platform={f.platform} />
+        <FilterBar months={months} month={f.month} hidePlatform />
       </div>
+      <NetworkTabs value={f.platform} counts={{ facebook: data.accounts.filter((a) => a.platform === "facebook").length, instagram: data.accounts.filter((a) => a.platform === "instagram").length }} />
 
       {fbGap && <div className="note" style={{ marginBottom: 14 }}>Facebook solo tiene datos desde {fbFrom}. Para este mes se muestra únicamente Instagram; pide el export de FB de junio a septiembre para completar.</div>}
 

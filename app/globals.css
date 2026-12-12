@@ -135,3 +135,9 @@ table.t { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-
   .card { box-shadow: none; break-inside: avoid; }
   .report textarea { border: 0; padding: 0; min-height: 0; }
 }
+
+.seg2 { display: inline-flex; border: 1px solid var(--line-2); border-radius: 10px; overflow: hidden; background: var(--surface); }
+.seg2 button { font: inherit; border: 0; background: transparent; padding: 8px 16px; min-height: 38px; cursor: pointer; color: var(--ink); }
+.seg2 button + button { border-left: 1px solid var(--line-2); }
+.seg2 button.on { background: var(--accent); color: #fff; }
+.netbar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
