@@ -1,0 +1,62 @@
+{
+ "_ayuda": "Cifras oficiales tomadas de las capturas de 'Estadísticas > Resumen de contenido' de Meta Business Suite. Una entrada por perfil, red y periodo.",
+ "summaries": [
+  {
+   "profile": "noticias-sin-cuentos",
+   "platform": "facebook",
+   "from": "2026-06-01",
+   "to": "2026-12-11",
+   "source": "screenshots/noticias-sin-cuentos_facebook_2026-06-01_2026-12-11.png",
+   "metrics": {
+    "views": 10300087,
+    "views_followers": 270797,
+    "views_non_followers": 10029290,
+    "viewers": 3875478,
+    "plays_3s": 3000000,
+    "interactions": 331800,
+    "watch_time_hours": 23045
+   },
+   "formats_views": {
+    "Reels": 5582387,
+    "Foto": 4561328,
+    "Varias fotos": 152389,
+    "Historias": 3626,
+    "Otros": 216,
+    "Texto": 141
+   },
+   "formats_interactions": {
+    "Reels": 309471,
+    "Foto": 21513,
+    "Varias fotos": 508,
+    "Historias": 283,
+    "Otros": 47,
+    "Texto": 1
+   },
+   "content_published": {
+    "Fotos": 194,
+    "Historias": 124,
+    "Reels": 6
+   },
+   "notes": "Pico de ~1,45 M visualizaciones diarias a inicios de julio. Contenido publicado 'según 200 contenidos' (muestra de Meta)."
+  },
+  {
+   "profile": "noticias-sin-cuentos",
+   "platform": "instagram",
+   "from": "2026-06-01",
+   "to": "2026-12-11",
+   "source": "screenshots/noticias-sin-cuentos_instagram_2026-06-01_2026-12-11.png",
+   "metrics": {
+    "views": 253726,
+    "views_followers": 25996,
+    "views_non_followers": 227454,
+    "reach": 125800,
+    "interactions": 19000
+   },
+   "content_published": {
+    "Publicaciones": 500,
+    "Historias": 27
+   },
+   "notes": "El grueso de las vistas de IG se concentra en un pico de finales de junio. Meta muestra 3,5 M de visualizaciones combinadas: 3.262.196 en Facebook (contenido cruzado) + 253.726 en Instagram."
+  }
+ ]
+}

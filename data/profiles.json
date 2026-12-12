@@ -1,0 +1,23 @@
+{
+  "_ayuda": "Para agregar un perfil: copia un bloque, cambia slug/nombre y agrega sus cuentas (platform + external_id del CSV). aliases sirve si el CSV trae otro nombre de página.",
+  "profiles": [
+    {"slug": "noticias-sin-cuentos", "name": "Noticias Sin Cuentos", "portfolio": "La frontera Política", "region": "Nacional", "color": "#334155",
+     "accounts": [{"platform": "facebook", "external_id": "61590604568166"}, {"platform": "instagram", "external_id": "17841425758173977", "username": "noticiassincuentos"}]},
+    {"slug": "no-joda-barranquilla", "name": "No Joda Barranquilla", "portfolio": "Actualidad de Barranquilla Sin Filtros", "region": "Atlántico", "color": "#0f766e",
+     "accounts": [{"platform": "facebook", "external_id": "61590451576408"}, {"platform": "instagram", "external_id": "17841426683166300", "username": "nojodabarranquillaa"}]},
+    {"slug": "bogota-sin-cuentos", "name": "Bogotá Sin Cuentos", "portfolio": "Bogotá Sin Cuentos", "region": "Bogotá", "color": "#7c3aed",
+     "accounts": [{"platform": "facebook", "external_id": "61590589629288"}]},
+    {"slug": "el-montanero", "name": "El Montañero", "portfolio": "El Montañero", "region": "Antioquia", "color": "#2563eb",
+     "accounts": [{"platform": "facebook", "external_id": "61593492637161"}, {"platform": "instagram", "external_id": "17841436986896540", "username": "elmontaneroco"}]},
+    {"slug": "el-santandereano", "name": "El Santandereano", "portfolio": "El Santandereano", "region": "Santander", "color": "#64748b",
+     "accounts": [{"platform": "facebook", "external_id": "61594539865308", "aliases": ["El P Santandereano"]}]},
+    {"slug": "monteria-sin-rodeos", "name": "Montería Sin Rodeos", "portfolio": "MonteríaSinRodeos", "region": "Córdoba", "color": "#dc2626",
+     "accounts": [{"platform": "facebook", "external_id": "61590861327552"}, {"platform": "instagram", "external_id": "17841424591620500", "username": "monteriasinrodeos"}]},
+    {"slug": "el-acordeon-sin-filtro", "name": "El Acordeón Sin Filtro", "portfolio": "Opinión sin filtro", "region": "Cesar", "color": "#ea580c",
+     "accounts": [{"platform": "facebook", "external_id": "61590949103665", "aliases": ["Acordeón sin filtro"]}, {"platform": "instagram", "external_id": "17841424377060356", "username": "elacordeonsinfiltro"}]},
+    {"slug": "agenda-bolivar", "name": "Agenda Bolívar", "portfolio": "agendabolivar", "region": "Bolívar", "color": "#a16207",
+     "accounts": [{"platform": "facebook", "external_id": "61590679535492"}, {"platform": "instagram", "external_id": "17841422381334946", "username": "agendabolivar"}]},
+    {"slug": "voz-costena", "name": "Voz Costeña", "portfolio": "vozcostena", "region": "Caribe", "color": "#9333ea",
+     "accounts": [{"platform": "facebook", "external_id": "61590444736344"}]}
+  ]
+}

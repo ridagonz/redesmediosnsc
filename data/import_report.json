@@ -1,0 +1,56 @@
+{
+ "files": [
+  {
+   "file": "Jun-01-2026_Dec-11-2026_3281243472230156.csv",
+   "platform": "instagram",
+   "level": "posts",
+   "from": "2026-06-01",
+   "to": "2026-12-11",
+   "rows": 1953,
+   "imported": 1953,
+   "page_names": {
+    "el-acordeon-sin-filtro:instagram": "elacordeonsinfiltro",
+    "agenda-bolivar:instagram": "agendabolivar",
+    "el-montanero:instagram": "elmontaneroco",
+    "monteria-sin-rodeos:instagram": "monteriasinrodeos",
+    "no-joda-barranquilla:instagram": "nojodabarranquillaa",
+    "noticias-sin-cuentos:instagram": "noticiassincuentos"
+   }
+  },
+  {
+   "file": "Sep-12-2026_Dec-11-2026_1863868971347759.csv",
+   "platform": "facebook",
+   "level": "posts",
+   "from": "2026-09-12",
+   "to": "2026-12-11",
+   "rows": 1347,
+   "imported": 1347,
+   "page_names": {
+    "el-acordeon-sin-filtro:facebook": "Acordeón sin filtro",
+    "agenda-bolivar:facebook": "Agenda Bolivar",
+    "bogota-sin-cuentos:facebook": "Bogotá sin Cuentos",
+    "el-montanero:facebook": "El Montañero",
+    "el-santandereano:facebook": "El P Santandereano",
+    "monteria-sin-rodeos:facebook": "Montería sin rodeos",
+    "no-joda-barranquilla:facebook": "No joda Barranquilla",
+    "noticias-sin-cuentos:facebook": "Noticias Sin Cuentos",
+    "voz-costena:facebook": "Voz Costeña"
+   }
+  },
+  {
+   "file": "Sep-12-2026_Dec-11-2026_2920176138397111.csv",
+   "platform": "instagram",
+   "level": "stories",
+   "from": "2026-09-12",
+   "to": "2026-12-11",
+   "rows": 3,
+   "imported": 3,
+   "page_names": {
+    "el-acordeon-sin-filtro:instagram": "elacordeonsinfiltro",
+    "monteria-sin-rodeos:instagram": "monteriasinrodeos"
+   }
+  }
+ ],
+ "unmatched": {},
+ "posts_total": 3303
+}
