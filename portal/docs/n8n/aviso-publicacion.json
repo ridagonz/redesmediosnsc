@@ -1,0 +1,9 @@
+{
+  "name": "NSC: aviso de publicación",
+  "nodes": [
+    { "id": "b1", "name": "Aviso del portal", "type": "n8n-nodes-base.webhook", "typeVersion": 2, "position": [0, 0], "webhookId": "nsc-publicada", "parameters": { "httpMethod": "POST", "path": "nsc-publicada", "responseMode": "onReceived", "options": { "rawBody": true } } },
+    { "id": "b2", "name": "Verificar firma", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [260, 0], "parameters": { "jsCode": "// Pega aquí el secreto que mostró el panel, o léelo de una variable de n8n\nconst crypto = require('crypto');\nconst SECRETO = 'PEGA_EL_SECRETO';\nconst item = $input.first();\nconst raw = (await this.helpers.getBinaryDataBuffer(0, 'data')).toString('utf8');\nconst h = item.json.headers, ts = h['x-nsc-timestamp'];\nconst esperado = 'sha256=' + crypto.createHmac('sha256', SECRETO).update(`${ts}.${raw}`).digest('hex');\nconst a = Buffer.from(esperado), b = Buffer.from(h['x-nsc-signature'] || '');\nif (a.length !== b.length || !crypto.timingSafeEqual(a, b)) throw new Error('Firma no válida');\nif (Math.abs(Date.now() / 1000 - Number(ts)) > 300) throw new Error('Aviso vencido');\nconst d = JSON.parse(raw);\nreturn [{ json: { evento: d.event, titulo: d.article.title, enlace: d.article.url, mensaje: `${d.article.title}\\n\\n${d.article.url}` } }];" } }
+  ],
+  "connections": { "Aviso del portal": { "main": [[{ "node": "Verificar firma", "type": "main", "index": 0 }]] } },
+  "settings": { "executionOrder": "v1" }
+}

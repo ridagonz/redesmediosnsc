@@ -1,0 +1,13 @@
+{
+  "name": "NSC: enlace a borrador",
+  "nodes": [
+    { "id": "a1", "name": "Recibir enlace", "type": "n8n-nodes-base.webhook", "typeVersion": 2, "position": [0, 0], "webhookId": "nsc-enlace", "parameters": { "httpMethod": "POST", "path": "nsc-enlace", "authentication": "headerAuth", "responseMode": "responseNode", "options": {} } },
+    { "id": "a2", "name": "Crear borrador", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [260, 0], "parameters": { "method": "POST", "url": "https://TUDOMINIO.com/api/v1/ingest", "authentication": "genericCredentialType", "genericAuthType": "httpHeaderAuth", "sendBody": true, "specifyBody": "json", "jsonBody": "={{ JSON.stringify({ url: $json.body.url, text: $json.body.text, source_name: $json.body.source_name, note: $json.body.note }) }}", "options": { "timeout": 300000, "response": { "response": { "fullResponse": true, "neverError": true } } } } },
+    { "id": "a3", "name": "Responder", "type": "n8n-nodes-base.respondToWebhook", "typeVersion": 1.1, "position": [520, 0], "parameters": { "respondWith": "json", "responseBody": "={{ JSON.stringify($json.body) }}", "options": { "responseCode": "={{ $json.statusCode }}" } } }
+  ],
+  "connections": {
+    "Recibir enlace": { "main": [[{ "node": "Crear borrador", "type": "main", "index": 0 }]] },
+    "Crear borrador": { "main": [[{ "node": "Responder", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" }
+}
