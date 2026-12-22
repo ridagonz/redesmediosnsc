@@ -4,7 +4,7 @@ Tiempo de configuración repartido en cuatro servicios: Supabase, Vercel, tu pro
 
 ## 1. Base de datos en Supabase
 
-1. Crea un proyecto **nuevo** (no uses el del dashboard). Región sugerida: `us-east-1`. Guarda la contraseña de la base de datos.
+1. Crea una **organización nueva** en plan Pro solo para el portal y, dentro, un proyecto nuevo (no uses el del dashboard). El plan se cobra por organización: así los proyectos gratuitos que ya tengas siguen gratis. Región sugerida: `us-east-1`. Guarda la contraseña de la base de datos.
 2. Desde la carpeta `portal`, instala dependencias y aplica las migraciones:
 
 ```bash

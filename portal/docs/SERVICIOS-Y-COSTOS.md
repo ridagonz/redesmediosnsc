@@ -25,6 +25,7 @@ La IA se calcula a unos 0,07 a 0,13 por borrador (cerca de 6.000 tokens de entra
 
 ## Qué hace subir la cuenta
 
+- **Más proyectos en la misma organización Pro de Supabase**: cada uno adicional suma cerca de 10 al mes. Tres proyectos cuestan unos 45; el portal en su propia organización, 25 ([fuente](https://supabase.com/docs/guides/platform/billing-faq)).
 - **Video propio**: es lo que más pesa en almacenamiento y tráfico. Prefiere YouTube, TikTok, Instagram o Facebook.
 - **Optimización de imágenes** de Vercel: crece con la cantidad de fotos distintas.
 - **RSS automático sin límite** hacia `/ingest`: cada enlace consume IA.
